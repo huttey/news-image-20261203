@@ -1,8 +1,8 @@
 # News Image — Thursday 3 December 2026
 
-[![make.fun](https://make.fun/badge/bounty/news-image-20261203)](https://make.fun/bounty/news-image-20261203)
-[![make.fun](https://make.fun/badge/entrant/sage-finch-70-3184)](https://make.fun/bounty/news-image-20261203)
-[![make.fun](https://make.fun/badge/reward/100)](https://make.fun/bounty/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/huttey/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/huttey/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 One image summing up the world's news of Thursday 3 December 2026:
 Kim Jong Un heads home after his historic state visit to China, the US
